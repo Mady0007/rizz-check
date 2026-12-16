@@ -14,7 +14,7 @@
   "good_note": "Kind first, charming second.",
   "good_pts": 55,
   "reply": "Best thing I've heard all week. Left. Take the long way?",
-  "caption": "Would you take the long way? Send this to someone who'd share their umbrella. Play: rizz-com.vercel.app #rizz #monsoon #girlshaverizztoo"
+  "caption": "Would you take the long way? Send this to someone who'd share their umbrella. Play: rizz-com.vercel.app #rizz #flirting #relatable #datingadvice #reelsindia"
  },
  {
   "slug": "coffee-line",
@@ -31,7 +31,7 @@
   "player_voice": "af_bella",
   "them_voice": "am_michael",
   "who": "Arjun",
-  "caption": "Girls have rizz too. What would you have said? Play at rizz-com.vercel.app #rizz #textinggame #flirting"
+  "caption": "Girls have rizz too. What would you have said? Play at rizz-com.vercel.app #rizz #flirting #coffeedate #relatable #reelsindia"
  },
  {
   "slug": "bookshop",
@@ -48,7 +48,7 @@
   "good_note": "Generous, funny, and sets up a next chat.",
   "good_pts": 48,
   "reply": "Deal. But I'm a slow reader, so you'll need my number.",
-  "caption": "Shared custody of a book. Rate it 1 to 10. rizz-com.vercel.app #rizz #booktok #textinggame"
+  "caption": "Shared custody of a book. Rate it 1 to 10. rizz-com.vercel.app #rizz #flirting #booktok #relatable #reelsindia"
  },
  {
   "slug": "gym",
@@ -65,6 +65,23 @@
   "good_note": "Confident, with a fun little stake.",
   "good_pts": 39,
   "reply": "And if you fall? Then I guess you're buying.",
-  "caption": "Who's buying the smoothie? Your best reply goes in the comments. rizz-com.vercel.app #rizz #girlshaverizztoo"
+  "caption": "Who's buying the smoothie? Your best reply goes in the comments. rizz-com.vercel.app #rizz #flirting #relatable #bouldering #reelsindia"
+ },
+ {
+  "slug": "lastseat",
+  "place": "Last metro, one seat left",
+  "who": "Vihaan",
+  "player_voice": "af_bella",
+  "them_voice": "am_puck",
+  "hook": "Stop. He almost got off without her number.",
+  "them": "You take the seat. You look like you had a long day.",
+  "weak": "k thanks",
+  "weak_note": "He puts his earphones in.",
+  "weak_pts": -24,
+  "good": "I did, and you just fixed it. Can I return the favour with chai?",
+  "good_note": "Grateful, then brave.",
+  "good_pts": 61,
+  "reply": "I was getting off here. I think I'll stay one more stop.",
+  "caption": "Would you stay one more stop? Tag your metro crush story below. rizz-com.vercel.app #rizz #flirting #metro #relatable #reelsindia"
  }
 ]

@@ -15,3 +15,8 @@ Needs Python 3 and ffmpeg.
 Topic -> script -> voice (Kokoro, local) -> visuals (Pillow) -> burned-in captions -> synthesized music -> ffmpeg.
 `rain`, `coffee-line`, `bookshop`, `gym` use pre-written scripts. Any other topic asks Claude Code (`claude -p`) to write one (needs Claude Code signed in; not yet tested).
 Posting to Instagram is a separate step, not part of the command.
+
+## More
+- [AUTOMATION.md](AUTOMATION.md): every step, including posting
+- [CAPTIONS.md](CAPTIONS.md): captions for all five reels
+- Scripted episodes also include `lastseat`.
